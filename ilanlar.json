@@ -1,1 +1,132 @@
-{"updated_at":null,"items":[],"sources":{}}
+{
+  "updated_at": "2026-12-06T20:23:27+00:00",
+  "scan_started_at": "2026-12-06T20:23:00+00:00",
+  "items": [
+    {
+      "id": "7359e5579b1b4dce9ed26df5",
+      "title": "24 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/kpss-20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
+      "source": "osym",
+      "type": "Merkezi atama",
+      "published": "2026-07-24",
+      "first_seen": "2026-12-06T20:23:00+00:00",
+      "last_seen": "2026-12-06T20:23:00+00:00",
+      "levels": [],
+      "codes": [],
+      "department_hint": false,
+      "score": null,
+      "deadline": null,
+      "city": null,
+      "detail_ok": true
+    },
+    {
+      "id": "f382c97974c3bee43bcc7c92",
+      "title": "24 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+      "url": "https://www.osym.gov.tr/kpss-20261-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+      "source": "osym",
+      "type": "Merkezi atama",
+      "published": "2026-07-24",
+      "first_seen": "2026-12-06T20:23:00+00:00",
+      "last_seen": "2026-12-06T20:23:00+00:00",
+      "levels": [
+        "Önlisans",
+        "Ortaöğretim"
+      ],
+      "codes": [],
+      "department_hint": false,
+      "score": null,
+      "deadline": null,
+      "city": null,
+      "detail_ok": true
+    },
+    {
+      "id": "ee7482746204f1ea0e18d91f",
+      "title": "3 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+      "url": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+      "source": "osym",
+      "type": "Merkezi atama",
+      "published": "2026-07-03",
+      "first_seen": "2026-12-06T20:23:00+00:00",
+      "last_seen": "2026-12-06T20:23:00+00:00",
+      "levels": [
+        "Lisans",
+        "Önlisans",
+        "Ortaöğretim"
+      ],
+      "codes": [],
+      "department_hint": false,
+      "score": null,
+      "deadline": null,
+      "city": null,
+      "detail_ok": true
+    },
+    {
+      "id": "63aacec8a657e5ca30a7456f",
+      "title": "2 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "url": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source": "osym",
+      "type": "Merkezi atama",
+      "published": "2026-07-02",
+      "first_seen": "2026-12-06T20:23:00+00:00",
+      "last_seen": "2026-12-06T20:23:00+00:00",
+      "levels": [],
+      "codes": [],
+      "department_hint": false,
+      "score": null,
+      "deadline": null,
+      "city": null,
+      "detail_ok": true
+    },
+    {
+      "id": "fd330ab0ff837e40c7e449d4",
+      "title": "7 Ocak 2026 KPSS-2025/2: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+      "url": "https://www.osym.gov.tr/kpss20252-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+      "source": "osym",
+      "type": "Merkezi atama",
+      "published": "2026-01-07",
+      "first_seen": "2026-12-06T20:23:00+00:00",
+      "last_seen": "2026-12-06T20:23:00+00:00",
+      "levels": [
+        "Önlisans",
+        "Ortaöğretim"
+      ],
+      "codes": [],
+      "department_hint": false,
+      "score": null,
+      "deadline": null,
+      "city": null,
+      "detail_ok": true
+    },
+    {
+      "id": "371a001d791de3b71ad7a437",
+      "title": "7 Ocak 2026 KPSS-2025/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/kpss20252-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
+      "source": "osym",
+      "type": "Merkezi atama",
+      "published": "2026-01-07",
+      "first_seen": "2026-12-06T20:23:00+00:00",
+      "last_seen": "2026-12-06T20:23:00+00:00",
+      "levels": [],
+      "codes": [],
+      "department_hint": false,
+      "score": null,
+      "deadline": null,
+      "city": null,
+      "detail_ok": true
+    }
+  ],
+  "sources": {
+    "yerel": {
+      "state": "error",
+      "checked_at": "2026-12-06T20:23:00+00:00",
+      "message": "HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyonetimler.c"
+    },
+    "osym": {
+      "state": "ok",
+      "checked_at": "2026-12-06T20:23:00+00:00",
+      "last_success": "2026-12-06T20:23:00+00:00",
+      "count": 6,
+      "detail_errors": 0
+    }
+  }
+}
