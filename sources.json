@@ -1,0 +1,11 @@
+[
+ {"id":"yerel","name":"Yerel Yönetimler Genel Müdürlüğü","url":"https://yerelyonetimler.csb.gov.tr/","type":"Belediye","enabled":true,"note":"Memur, zabıta, itfaiye ve sözleşmeli alım başlıkları"},
+ {"id":"osym","name":"ÖSYM","url":"https://www.osym.gov.tr/Duyurular/Index","type":"Merkezi atama","enabled":true,"note":"KPSS tercih ve yerleştirme duyuruları"},
+ {"id":"sbb","name":"SBB Kamu İlan Portalı","url":"https://kamuilan.sbb.gov.tr/","type":"Kamu","enabled":false,"note":"Otomatik bağlayıcı henüz eklenmedi"},
+ {"id":"kariyer","name":"Kariyer Kapısı","url":"https://kariyerkapisi.gov.tr/","type":"Kamu","enabled":false,"note":"Otomatik bağlayıcı henüz eklenmedi"},
+ {"id":"ilan","name":"İlan.gov.tr","url":"https://www.ilan.gov.tr/","type":"Kamu","enabled":false,"note":"Otomatik bağlayıcı henüz eklenmedi"},
+ {"id":"rg","name":"Resmî Gazete","url":"https://www.resmigazete.gov.tr/","type":"Kamu","enabled":false,"note":"Otomatik bağlayıcı henüz eklenmedi"},
+ {"id":"iskur","name":"İŞKUR","url":"https://www.iskur.gov.tr/","type":"Kamu işçisi","enabled":false,"note":"Otomatik bağlayıcı henüz eklenmedi"},
+ {"id":"edirne","name":"Edirne Belediyesi","url":"https://www.edirne.bel.tr/","type":"Belediye","enabled":false,"note":"Otomatik bağlayıcı henüz eklenmedi"},
+ {"id":"trakya","name":"Trakya Üniversitesi","url":"https://pdb.trakya.edu.tr/","type":"Üniversite","enabled":false,"note":"Otomatik bağlayıcı henüz eklenmedi"}
+]
