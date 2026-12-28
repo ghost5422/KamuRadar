@@ -1,7 +1,44 @@
 {
-  "updated_at": "2026-12-28T11:17:35+00:00",
-  "scan_started_at": "2026-12-28T11:17:18+00:00",
+  "updated_at": "2026-12-28T22:22:45+00:00",
+  "scan_started_at": "2026-12-28T22:22:27+00:00",
   "items": [
+    {
+      "id": "b0255b908c3352cde98bccf8",
+      "title": "28 Aralık 2026 KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
+      "source": "osym",
+      "type": "Merkezi atama",
+      "published": "2026-12-28",
+      "first_seen": "2026-12-28T22:22:27+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
+      "levels": [],
+      "codes": [],
+      "department_hint": false,
+      "score": null,
+      "deadline": null,
+      "city": null,
+      "detail_ok": true
+    },
+    {
+      "id": "d4c547fc8bbe53b963a180bc",
+      "title": "28 Aralık 2026 KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+      "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+      "source": "osym",
+      "type": "Merkezi atama",
+      "published": "2026-12-28",
+      "first_seen": "2026-12-28T22:22:27+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
+      "levels": [
+        "Önlisans",
+        "Ortaöğretim"
+      ],
+      "codes": [],
+      "department_hint": false,
+      "score": null,
+      "deadline": null,
+      "city": null,
+      "detail_ok": true
+    },
     {
       "id": "93142aa5d7a30f5fbd99a54a",
       "title": "17 Aralık 2026 KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
@@ -10,7 +47,7 @@
       "type": "Merkezi atama",
       "published": "2026-12-17",
       "first_seen": "2026-12-17T12:55:35+00:00",
-      "last_seen": "2026-12-28T11:17:18+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -27,7 +64,7 @@
       "type": "Merkezi atama",
       "published": "2026-12-17",
       "first_seen": "2026-12-17T12:55:35+00:00",
-      "last_seen": "2026-12-28T11:17:18+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
       "levels": [
         "Lisans",
         "Önlisans",
@@ -48,7 +85,7 @@
       "type": "Merkezi atama",
       "published": "2026-07-24",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-28T11:17:18+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -65,7 +102,7 @@
       "type": "Merkezi atama",
       "published": "2026-07-24",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-28T11:17:18+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
       "levels": [
         "Önlisans",
         "Ortaöğretim"
@@ -85,7 +122,7 @@
       "type": "Merkezi atama",
       "published": "2026-07-03",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-28T11:17:18+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
       "levels": [
         "Lisans",
         "Önlisans",
@@ -106,7 +143,7 @@
       "type": "Merkezi atama",
       "published": "2026-07-02",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-28T11:17:18+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -123,7 +160,7 @@
       "type": "Merkezi atama",
       "published": "2026-01-07",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-28T11:17:18+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
       "levels": [
         "Önlisans",
         "Ortaöğretim"
@@ -143,7 +180,7 @@
       "type": "Merkezi atama",
       "published": "2026-01-07",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-28T11:17:18+00:00",
+      "last_seen": "2026-12-28T22:22:27+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -156,14 +193,14 @@
   "sources": {
     "yerel": {
       "state": "error",
-      "checked_at": "2026-12-28T11:17:18+00:00",
+      "checked_at": "2026-12-28T22:22:27+00:00",
       "message": "HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyonetimler.c"
     },
     "osym": {
       "state": "ok",
-      "checked_at": "2026-12-28T11:17:18+00:00",
-      "last_success": "2026-12-28T11:17:18+00:00",
-      "count": 8,
+      "checked_at": "2026-12-28T22:22:27+00:00",
+      "last_success": "2026-12-28T22:22:27+00:00",
+      "count": 10,
       "detail_errors": 0
     }
   }
