@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T23:31:24+00:00",
-  "scan_started_at": "2026-12-29T23:31:08+00:00",
+  "updated_at": "2026-12-30T06:12:04+00:00",
+  "scan_started_at": "2026-12-30T06:11:47+00:00",
   "items": [
     {
       "id": "3e463167cdfd49eda52c3b29",
@@ -10,7 +10,7 @@
       "type": "Merkezi atama",
       "published": "2026-12-29",
       "first_seen": "2026-12-29T17:12:36+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [
         "Lisans",
         "Önlisans",
@@ -31,7 +31,7 @@
       "type": "Merkezi atama",
       "published": "2026-12-29",
       "first_seen": "2026-12-29T17:12:36+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -48,7 +48,7 @@
       "type": "Merkezi atama",
       "published": "2026-12-28",
       "first_seen": "2026-12-28T22:22:27+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -65,7 +65,7 @@
       "type": "Merkezi atama",
       "published": "2026-12-28",
       "first_seen": "2026-12-28T22:22:27+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [
         "Önlisans",
         "Ortaöğretim"
@@ -85,7 +85,7 @@
       "type": "Merkezi atama",
       "published": "2026-12-17",
       "first_seen": "2026-12-17T12:55:35+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -102,7 +102,7 @@
       "type": "Merkezi atama",
       "published": "2026-12-17",
       "first_seen": "2026-12-17T12:55:35+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [
         "Lisans",
         "Önlisans",
@@ -123,7 +123,7 @@
       "type": "Merkezi atama",
       "published": "2026-07-24",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -140,7 +140,7 @@
       "type": "Merkezi atama",
       "published": "2026-07-24",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [
         "Önlisans",
         "Ortaöğretim"
@@ -160,7 +160,7 @@
       "type": "Merkezi atama",
       "published": "2026-07-03",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [
         "Lisans",
         "Önlisans",
@@ -181,7 +181,7 @@
       "type": "Merkezi atama",
       "published": "2026-07-02",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -198,7 +198,7 @@
       "type": "Merkezi atama",
       "published": "2026-01-07",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [
         "Önlisans",
         "Ortaöğretim"
@@ -218,7 +218,7 @@
       "type": "Merkezi atama",
       "published": "2026-01-07",
       "first_seen": "2026-12-06T20:23:00+00:00",
-      "last_seen": "2026-12-29T23:31:08+00:00",
+      "last_seen": "2026-12-30T06:11:47+00:00",
       "levels": [],
       "codes": [],
       "department_hint": false,
@@ -231,13 +231,13 @@
   "sources": {
     "yerel": {
       "state": "error",
-      "checked_at": "2026-12-29T23:31:08+00:00",
+      "checked_at": "2026-12-30T06:11:47+00:00",
       "message": "HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyonetimler.c"
     },
     "osym": {
       "state": "ok",
-      "checked_at": "2026-12-29T23:31:08+00:00",
-      "last_success": "2026-12-29T23:31:08+00:00",
+      "checked_at": "2026-12-30T06:11:47+00:00",
+      "last_success": "2026-12-30T06:11:47+00:00",
       "count": 12,
       "detail_errors": 0
     }
